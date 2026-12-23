@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de" data-aussehen="hell"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Kammklar"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%231d3c6e%22%2F%3E%3CclipPath%20id%3D%22p%22%3E%3Crect%20x%3D%2236%22%20y%3D%2220%22%20width%3D%2228%22%20height%3D%2260%22%2F%3E%3C%2FclipPath%3E%3Crect%20x%3D%2236%22%20y%3D%2220%22%20width%3D%2228%22%20height%3D%2260%22%20fill%3D%22%23fff%22%2F%3E%3Cg%20clip-path%3D%22url(%23p)%22%20stroke-width%3D%229%22%3E%3Cpath%20d%3D%22M30%2044%2070%204M30%2080%2070%2040M30%20116%2070%2076%22%20stroke%3D%22%23c3252f%22%2F%3E%3Cpath%20d%3D%22M30%2062%2070%2022M30%2098%2070%2058%22%20stroke%3D%22%233b6fd0%22%2F%3E%3C%2Fg%3E%3Crect%20x%3D%2231%22%20y%3D%2213%22%20width%3D%2238%22%20height%3D%229%22%20rx%3D%224%22%20fill%3D%22%23d9dce1%22%2F%3E%3Crect%20x%3D%2231%22%20y%3D%2278%22%20width%3D%2238%22%20height%3D%229%22%20rx%3D%224%22%20fill%3D%22%23d9dce1%22%2F%3E%3C%2Fsvg%3E"><meta name="robots" content="noindex,nofollow"><title>Kammklar</title><meta name="claude:search" content="Terminbuchung für Friseursalons: Salon registrieren, in sieben Schritten einrichten, QR-Code ausgeben, Mitarbeiter annehmen und Termine verwalten.">
+<style>:root{color-scheme:light;--bg:#f5f4f1;--card:#fff;--text:#161a22;--muted:#5d6473;--line:#e1e0dc;--acc:#1d3c6e;--acctext:#fff;--warn:#7a4d06;--warnbg:#fbeecd;--voll:#e9e8e4;--volltext:#555a66;--neu:#8accf7;--neutext:#08263f;--stamm:#14306e;--normal:#737a89}
+@media(prefers-color-scheme:dark){:root:not([data-aussehen=hell]){color-scheme:dark;--bg:#000;--card:#111113;--text:#eef0f5;--muted:#9aa2b3;--line:#2a2a2e;--acc:#8ab0f0;--acctext:#0b1730;--warn:#ffd08a;--warnbg:#372812;--voll:#1b1b1e;--volltext:#b4bbc9;--neu:#9bd6ff;--neutext:#06243d;--stamm:#3059b5;--normal:#8f97a8}}
+:root[data-aussehen=dunkel]{color-scheme:dark;--bg:#000;--card:#111113;--text:#eef0f5;--muted:#9aa2b3;--line:#2a2a2e;--acc:#8ab0f0;--acctext:#0b1730;--warn:#ffd08a;--warnbg:#372812;--voll:#1b1b1e;--volltext:#b4bbc9;--neu:#9bd6ff;--neutext:#06243d;--stamm:#3059b5;--normal:#8f97a8}
+html{background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:620px;margin:0 auto;padding:0 14px 60px}
+header{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;align-items:center;gap:12px;height:64px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+h1{font-size:1.15rem;font-weight:700;letter-spacing:.01em;margin:0;line-height:1.25}h2{font-size:1.05rem;margin:18px 0 8px}
+.test{background:var(--warnbg);color:var(--warn);border-radius:4px;padding:8px 10px;font-size:.85rem;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px;margin-bottom:10px}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px}
+input[type=checkbox]{width:auto;margin-right:8px}
+label{display:block;margin:8px 0 4px;font-size:.9rem;color:var(--muted)}
+label.haken{display:flex;align-items:flex-start;color:var(--text)}label.haken input{margin-top:4px}
+button{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px 12px;cursor:pointer;min-height:44px}
+button.haupt,button.an{background:var(--acc);color:var(--acctext);border-color:var(--acc)}
+button:disabled{opacity:.35;cursor:default}
+.reihe{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.reihe>.flex{flex:1;min-width:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.monat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.monat small{color:var(--muted)}.monat button{padding:6px 0;min-height:42px}
+.zeiten{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px}
+.termin{border-left:4px solid var(--acc)}
+.termin.abgesagt,.termin.nicht_erschienen{opacity:.55}
+input[type=time]{min-width:130px}
+a.knopf{display:inline-flex;align-items:center;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;color:inherit;text-decoration:none}
+.leise{color:var(--muted);font-size:.88rem}
+.qr{background:#fff;padding:14px;border-radius:6px;max-width:280px;margin:0 auto}.qr svg{width:100%;height:auto;display:block}
+
+.kopf{position:sticky;top:64px;z-index:2;background:var(--bg);padding:6px 0 8px}.kopf .tabs{margin-bottom:6px}.kopf .tabs button{flex:1}
+.datum{position:relative;display:flex;align-items:center;justify-content:center;margin:0;min-height:44px;color:var(--text);font-weight:600;font-size:1.05rem;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.datum input{position:absolute;inset:0;opacity:0}
+.raster{margin:10px 0 24px;padding:16px 0;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.flaeche{position:relative;cursor:pointer}
+.stunde{position:absolute;left:60px;right:12px;border-top:1px solid var(--line)}
+.stunde span{position:absolute;right:calc(100% + 10px);top:-.7em;font-size:.75rem;line-height:1.4;color:var(--muted);font-variant-numeric:tabular-nums}
+.block{position:absolute;left:60px;right:12px;border:0;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25;background:var(--voll);color:var(--volltext);cursor:default}
+.block strong{font-size:1rem;font-weight:600}.block span{font-size:.85rem}
+.block.klein{flex-direction:row;gap:8px}.block.klein strong{font-size:.85rem}.block.klein span{font-size:.8rem}
+button.block.mein{background:var(--acc);color:var(--acctext);min-height:0;padding:0;cursor:pointer}
+.schleier{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:3}
+.blatt{position:fixed;left:0;right:0;bottom:0;max-width:620px;margin:0 auto;max-height:92dvh;overflow-y:auto;z-index:4;background:var(--bg);border-radius:8px 8px 0 0;padding:14px 14px 24px}
+button.breit{width:100%;margin-top:10px}button.apple{background:#000;color:#fff;border-color:#000}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.friseure{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}
+.friseure button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px}.friseure small{font-size:.78rem;opacity:.85}
+.friseure button:disabled{border-style:dashed;opacity:.45}
+.marke{min-width:0}.marke small{display:block;font-size:.8rem;color:var(--muted)}
+.burger{flex:none;display:flex;align-items:center;justify-content:center;width:44px;padding:0}
+.menue{position:fixed;top:0;bottom:0;left:0;width:min(290px,82vw);overflow-y:auto;z-index:4;background:var(--card);border-right:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column}
+.menuekopf{display:flex;align-items:center;gap:8px;padding:0 12px 12px;border-bottom:1px solid var(--line)}
+.menue .punkt{border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:14px 16px;min-height:52px}
+.menue .wechsel{margin-top:auto;border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
+.block.winzig strong,.block.winzig span{display:none}
+.marke{flex:1}.marke h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.umschalter{display:flex;margin:10px 0 6px}.umschalter button{flex:1;border-radius:0}
+.umschalter button:first-child{border-radius:4px 0 0 4px}.umschalter button:last-child{border-radius:0 4px 4px 0}
+.marker{display:inline-block;font-size:.72rem;font-weight:600;border:1px solid var(--acc);color:var(--acc);border-radius:3px;padding:0 6px;vertical-align:middle}
+button.block.kunde{background:var(--acc);color:var(--acctext);min-height:0;padding:0 8px;cursor:pointer;align-items:flex-start;text-align:left;justify-content:flex-start;padding-top:4px}
+button.block.kunde strong,button.block.kunde span{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button.block.kunde.klein{align-items:center;padding-top:0}
+button.block.kunde.erledigt{background:var(--voll);color:var(--volltext)}button.block.kunde.erledigt strong::before{content:"✓ "}
+button.block.kunde.nicht_erschienen{background:transparent;color:var(--muted);border:1px dashed var(--muted)}button.block.kunde.nicht_erschienen strong{text-decoration:line-through}
+.woche{display:grid;gap:3px;margin:0 0 24px;padding:8px 6px 14px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.woche>button{padding:4px 0;min-height:44px;font-size:.8rem;line-height:1.25}
+.skala{position:relative;margin-top:8px}.skala span{position:absolute;right:3px;transform:translateY(-50%);font-size:.68rem;color:var(--muted)}
+.spalte{position:relative;margin-top:8px;border-left:1px solid var(--line)}.spalte .stunde{left:0;right:0}
+.spalte.zu{background:var(--voll)}.spalte em{position:absolute;top:8px;left:0;right:0;text-align:center;font-size:.7rem;font-style:normal;color:var(--volltext)}
+.eintrag{position:absolute;left:2px;right:1px;min-height:0;padding:1px 2px;border:0;border-radius:3px;background:var(--acc);color:var(--acctext);font-size:.66rem;line-height:1.15;text-align:left;overflow:hidden;white-space:nowrap;display:flex;flex-direction:column;justify-content:flex-start}
+.eintrag.erledigt{background:var(--voll);color:var(--volltext)}.eintrag.nicht_erschienen{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+.art-neu{--art:var(--neu)}.art-stamm{--art:var(--stamm)}.art-normal{--art:var(--normal)}
+.karte{display:flex;flex-direction:column;align-items:stretch;gap:2px;width:100%;text-align:left;margin-bottom:8px;border-left:8px solid var(--art)}
+.karte.abgesagt,.karte.nicht_erschienen{opacity:.55}
+.zeile{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.marker{border-color:var(--art,var(--acc));color:var(--art,var(--acc));white-space:nowrap}
+.faellig{font-size:.8rem;font-weight:600;color:var(--warn)}
+.feld{position:fixed;top:0;bottom:0;right:0;width:min(340px,90vw);overflow-y:auto;z-index:4;background:var(--bg);border-top:8px solid var(--art,var(--acc));border-left:1px solid var(--line);padding:14px 14px 32px}
+.feld h2{border-top:1px solid var(--line);padding-top:14px}
+.wochentage{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:8px}.wochentage button{padding:4px 0;line-height:1.3;font-size:.85rem}
+.wochentage button.heute{border-color:var(--acc);border-width:2px}
+.mitte{text-align:center}
+.umschalter button{display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 2px;white-space:nowrap;font-size:.9rem}
+.punktfarbe{width:9px;height:9px;border-radius:2px;background:var(--art);flex:none}
+.marker.neu,.art-neu .marker{background:var(--neu);border-color:var(--neu);color:var(--neutext)}
+.art-stamm .marker{background:var(--stamm);border-color:var(--stamm);color:#fff}
+button.block.kunde.art-neu,.eintrag.art-neu{background:var(--neu);color:var(--neutext)}
+button.block.kunde.art-stamm,.eintrag.art-stamm{background:var(--stamm);color:#fff}
+button.block.kunde.art-normal,.eintrag.art-normal{background:var(--normal);color:#fff}
+button.block.kunde.erledigt,.eintrag.erledigt{opacity:.45}
+button.block.kunde.nicht_erschienen,.eintrag.nicht_erschienen{background:transparent;color:var(--muted);border:2px dashed var(--art)}
+.umschalter button.an .punktfarbe{outline:1px solid #fff}
+.balken{height:6px;background:var(--line);border-radius:3px;margin-bottom:14px}.balken i{display:block;height:100%;background:var(--acc);border-radius:3px}
+.card>h2:first-child{margin-top:0}
+main>button.karte{padding:14px;border-left-color:var(--acc)}
+button.karte strong{font-size:1.05rem}
+p.mitte{overflow-wrap:anywhere}
+.wochenwahl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:14px}.wochenwahl button{padding:0;font-weight:600}
+.zeitpaar{flex-wrap:nowrap}.zeitpaar select{min-height:48px;font-size:1.05rem;text-align:center;text-align-last:center}
+.tagzeile{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.aushang{background:#fff;color:#161a22;border:1px solid #e1e0dc;border-top:6px solid #1d3c6e;border-radius:6px;padding:28px 20px 24px;margin:12px 0;text-align:center}
+.aushang>strong{display:block;font-size:1.5rem;line-height:1.2;color:#1d3c6e;overflow-wrap:anywhere}.aushang p{margin:6px 0 0;font-size:1.05rem}.aushang .qr{max-width:270px;padding:0;margin:24px auto 18px}.aushang small{display:block;margin-top:10px;color:#5d6473}
+.leistung{display:grid;grid-template-columns:minmax(0,1fr) 72px auto 44px;gap:6px;align-items:center;margin-bottom:8px}.leistung button{padding:0}
+[hidden]{display:none!important}
+.fuss{display:flex;justify-content:center;gap:20px;padding:0 14px 28px;font-size:.88rem}.fuss a{color:var(--muted);padding:10px 0}
+</style></head>
+<body><main class="wrap" id="app"><p class="leise">Einen Moment bitte.</p></main><script src="qrcode.js"></script><script type="module" src="app.js"></script></body></html>
